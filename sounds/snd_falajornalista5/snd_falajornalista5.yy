@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_falajornalista5",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":6.84,
+  "exportDir":"",
+  "name":"snd_falajornalista5",
+  "parent":{
+    "name":"Falas Jornalista",
+    "path":"folders/Falas Jornalista.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":48000,
+  "soundFile":"snd_falajornalista5.mp3",
+  "volume":1.0,
+}
